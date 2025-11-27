@@ -35,7 +35,7 @@ Running the Application
 
 Run the script with:
 
-    python your_script_name.py
+    python antColonyOpt.py
 
 How to Use
 
